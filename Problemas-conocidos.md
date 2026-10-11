@@ -15,6 +15,10 @@ El programa es una **versión alpha**: puede fallar de formas que aún no se han
 - Un zip con muchos archivos de ROM sueltos (sin comprimidos dentro) se trata como un solo juego, no como un pack.
 - Algunos sistemas no tienen carpeta oficial en ES-DE (por ejemplo GP32): hay que elegir la carpeta a mano.
 
+## Errores inesperados
+
+Si ocurre un error que no estaba previsto, la aplicación no se cierra: lo anota en la trazabilidad (`unhandled_exception`), muestra un aviso y sigue funcionando. Si algo no se ve bien después, vuelve a analizar la colección.
+
 ## Otros
 
 - El ejecutable no está firmado: Windows SmartScreen muestra un aviso.

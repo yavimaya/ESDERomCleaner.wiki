@@ -19,6 +19,21 @@ Menú **Añadir ROMs › Añadir ROMs…**. Sirve para meter ROMs nuevas en la c
 
 Cuando hay varias carpetas posibles (`megadrive`, `genesis`, `megadrivejp`…) se usa siempre la **genérica** del sistema (la primera). Lo que no es una ROM (xml, imágenes, vídeos, partidas guardadas, textos…) se descarta sin más.
 
+## Duplicadas
+
+Las ROMs que **ya existen en la colección** no se añaden: se apartan en una tercera lista, oculta por defecto. El botón **⛔** de la barra inferior la muestra u oculta y, a su lado, aparece cuántas hay. Es una lista de solo lectura que indica, para cada una, con qué archivo coincide y **por qué**:
+
+- **Nombre de fichero**: el mismo nombre en la carpeta del sistema (aunque cambie la extensión).
+- **Nombre de ROM**: el mismo nombre de juego, comparando con los archivos de la carpeta y con los nombres de su `gamelist.xml`.
+
+## Después de añadir
+
+Al terminar de añadir, el formulario pregunta si quieres **scrapear justo esas ROMs**. Si aceptas, se incorporan a sus `gamelist.xml` en segundo plano y se abre directamente la descarga masiva solo con las ROMs añadidas, que pueden ser de varios sistemas. Si no, al cerrar el formulario se incorporan igualmente a los gamelists.
+
+## Rendimiento
+
+La búsqueda de archivos, el examen de packs, la identificación, la copia, la extracción y la compresión trabajan **en paralelo** (varios archivos a la vez según los núcleos del equipo), y el CRC32 usa instrucciones de hardware.
+
 ## Packs
 
 Un comprimido que lleva dentro otros comprimidos se **extrae recursivamente** (hasta 6 niveles) hasta llegar a los archivos finales, que se identifican uno a uno. Lo extraído va a la carpeta temporal y se borra al vaciar las listas, al cerrar y al abrir el formulario.
