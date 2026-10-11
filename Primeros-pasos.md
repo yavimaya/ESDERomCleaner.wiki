@@ -1,0 +1,20 @@
+# Primeros pasos
+
+## Requisitos
+
+- Windows 10/11 de 64 bits.
+- Para scrapear: una cuenta de [ScreenScraper](https://www.screenscraper.fr/) y las credenciales de desarrollador (ID y contraseña) que su API exige. Se piden desde la propia aplicación y se guardan cifradas (DPAPI).
+
+## Instalación
+
+1. Descarga `ESDERomCleaner-<versión>-win-x64.exe` desde [Releases](https://github.com/yavimaya/ESDERomCleaner/releases). No hace falta instalar .NET ni 7-Zip: el ejecutable lo lleva todo.
+2. Ábrelo. La primera vez tarda unos segundos más (se extrae a una carpeta temporal).
+3. Windows SmartScreen puede avisar de «editor desconocido» porque el ejecutable no está firmado: *Más información › Ejecutar de todas formas*.
+
+## Primer uso
+
+1. Escribe o elige la **carpeta raíz** de tu colección (la que contiene `Roms` y `ES-DE`). Si no existe o no tiene la estructura, la aplicación te lo explica y te ofrece [[crearla|Estructura de la colección]].
+2. Pulsa **Analizar colección**. Si hay ROMs que no figuran en ningún `gamelist.xml`, te ofrece añadirlas.
+3. Explora por sistema y categoría, y usa los menús: *Opciones*, *Scrapeo*, *Curado*, *Añadir ROMs* y *Trazabilidad*.
+
+> Prueba siempre con una copia de la colección: el borrado y los cambios en gamelists son reales.
