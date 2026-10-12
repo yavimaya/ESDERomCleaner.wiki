@@ -4,11 +4,13 @@
 
 Por defecto `%LOCALAPPDATA%\ESDERomCleaner`. Se cambia en **Opciones › Carpeta de datos…** (aparece la actual, con *Examinar…* y *Valor por defecto*). Contiene:
 
-- `settings.json`, `database.csv` (caché del análisis) y `traceability.jsonl` (trazas).
+- `settings.json`: **todas las preferencias en un único archivo** (opciones, idioma, imagen por defecto, almacenamiento de ROMs, bases de datos, descarga masiva, idiomas del curado y las **colecciones** guardadas con sus cifras). Los archivos sueltos de versiones anteriores se incorporan al arrancar y se borran.
+- `collections\<huella>\`: la caché del análisis de cada colección (`analysis.json` y `database.csv`). La huella sale de la carpeta de la colección.
+- `traceability.jsonl` (trazas).
 - Credenciales cifradas, caché de sistemas y cuotas de ScreenScraper, `media_cache\` y `media_backups\`.
-- `language.txt` (idioma de la interfaz: `system`, `es` o `en`) y `screenscraper_genres.json` (nombres de género en inglés, descargados la primera vez que usas la interfaz en inglés).
+- `screenscraper_genres.json` (nombres de género en inglés, descargados la primera vez que usas la interfaz en inglés).
 - `rom_languages.json` y `curation*.json` (reglas, supracategorías, perfiles, idiomas).
-- `dats\` (bases de datos de hashes, importadas e índice), `dat_settings.json`, `dat_imports.json` y `storage_options.json`.
+- `dats\` (bases de datos de hashes, importadas e índice) y `dat_imports.json`.
 
 Al cambiarla **no se mueven** los datos actuales. Si la nueva está vacía, la aplicación pide confirmación y crea los archivos mínimos de trabajo (carpetas `dats`, `media_cache`, `media_backups` y los ajustes actuales). Si ya contiene datos de la aplicación, los usa y conviene reiniciar para cargar sus ajustes. El archivo `folders.json` (donde se guarda esta elección) siempre vive en la carpeta por defecto.
 

@@ -2,6 +2,8 @@
 
 - [[Inicio|Home]]
 - [[Primeros pasos]]
+- [[Colecciones]]
+- [[Ventana principal]]
 - [[Estructura de la colección]]
 - [[Añadir ROMs]]
 - [[Bases de datos de ROMs]]

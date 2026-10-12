@@ -13,9 +13,9 @@
 
 ## Primer uso
 
-1. Escribe o elige la **carpeta raíz** de tu colección (la que contiene `Roms` y `ES-DE`). Si no existe o no tiene la estructura, la aplicación te lo explica y te ofrece [[crearla|Estructura de la colección]].
+1. Crea una [[colección|Colecciones]] en **Colecciones › Crear colección…**: un nombre, la **carpeta raíz** (la que contiene `Roms` y `ES-DE`) y un comentario. Si la carpeta no tiene la estructura, el primer análisis te ofrece [[crearla|Estructura de la colección]]. Al arrancar el programa no hay ninguna colección cargada: elige una del menú.
 2. Pulsa **Analizar colección**. Si hay ROMs que no figuran en ningún `gamelist.xml`, te ofrece añadirlas.
-3. Explora por sistema y categoría, y usa los menús: *Opciones*, *Scrapeo*, *Curado*, *Añadir ROMs* y *Trazabilidad*.
+3. Explora por sistema y categoría (ver [[Ventana principal]]), y usa los menús: *Opciones*, *Colecciones*, *Scrapeo*, *Curado*, *Añadir ROMs*, *Trazabilidad* y *Ayuda*.
 4. El idioma de la interfaz se elige en **Opciones › Idioma**: *Predeterminado del sistema* (español si Windows está en español, inglés en cualquier otro caso), *Español* o *English*. El cambio es inmediato. Los gamelists existentes no se modifican; los metadatos que descargues después llegan en el idioma elegido.
 
 > Prueba siempre con una copia de la colección: el borrado y los cambios en gamelists son reales.

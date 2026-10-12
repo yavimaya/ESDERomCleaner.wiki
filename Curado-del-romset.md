@@ -5,9 +5,10 @@ Menú **Curado › Reglas de curado (análisis)…**. Análisis de solo lectura 
 - **Categorías** de tu colección y **supracategorías** editables (juegos de mesa japoneses, deportes mayoritarios o minoritarios, novelas visuales, estrategia, quiz, educativos…). Se editan en el formulario de supracategorías.
 - **Idiomas**: se eligen los idiomas que entiendes; los de cada ROM se traen de ScreenScraper (opción *Idiomas* de la descarga masiva), con apoyo de las etiquetas del nombre del archivo.
 - **Exclusiones a mano**: doble clic sobre una candidata para excluirla (aparece tachada).
+- **Excluir de la colección**: con el menú contextual (o el botón) sobre las candidatas seleccionadas se marcan `nogamecount` y `nomultiscrape` en su gamelist y desaparecen de la lista y de la ventana principal; no se borra nada.
 - **Perfiles**: guarda y recupera tus selecciones, exclusiones y supracategorías.
 - **Exportar CSV** de las candidatas.
-- **Eliminar candidatas**: pide confirmación y usa el mismo flujo de borrado seguro que la ventana principal.
+- **Eliminar candidatas**: el botón actúa sobre todo lo marcado y el menú contextual, solo sobre las candidatas seleccionadas. Muestran la misma confirmación que el borrado de la ventana principal (**BORRAR** / **Cancelar**) y usan su mismo flujo de borrado seguro.
 
 ## Borrado seguro
 

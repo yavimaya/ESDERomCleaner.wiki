@@ -7,6 +7,8 @@ Herramienta de escritorio para Windows que ayuda a **crear, mantener y "curar" u
 ## Índice
 
 - [[Primeros pasos]]
+- [[Colecciones]]
+- [[Ventana principal]]
 - [[Estructura de la colección]]
 - [[Añadir ROMs]]
 - [[Bases de datos de ROMs]]
