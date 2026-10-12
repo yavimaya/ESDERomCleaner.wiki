@@ -6,6 +6,7 @@ Por defecto `%LOCALAPPDATA%\ESDERomCleaner`. Se cambia en **Opciones › Carpeta
 
 - `settings.json`, `database.csv` (caché del análisis) y `traceability.jsonl` (trazas).
 - Credenciales cifradas, caché de sistemas y cuotas de ScreenScraper, `media_cache\` y `media_backups\`.
+- `language.txt` (idioma de la interfaz: `system`, `es` o `en`) y `screenscraper_genres.json` (nombres de género en inglés, descargados la primera vez que usas la interfaz en inglés).
 - `rom_languages.json` y `curation*.json` (reglas, supracategorías, perfiles, idiomas).
 - `dats\` (bases de datos de hashes, importadas e índice), `dat_settings.json`, `dat_imports.json` y `storage_options.json`.
 
