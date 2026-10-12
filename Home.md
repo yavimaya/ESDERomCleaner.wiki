@@ -13,6 +13,7 @@ Herramienta de escritorio para Windows que ayuda a **crear, mantener y "curar" u
 - [[Añadir ROMs]]
 - [[Bases de datos de ROMs]]
 - [[Scrapeo con ScreenScraper]]
+- [[RetroAchievements]]
 - [[Curado del romset]]
 - [[Clonar a otra carpeta o SD]]
 - [[Carpetas y datos de la aplicación]]

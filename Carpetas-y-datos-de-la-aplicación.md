@@ -7,7 +7,8 @@ Por defecto `%LOCALAPPDATA%\ESDERomCleaner`. Se cambia en **Opciones › Carpeta
 - `settings.json`: **todas las preferencias en un único archivo** (opciones, idioma, imagen por defecto, almacenamiento de ROMs, bases de datos, descarga masiva, idiomas del curado y las **colecciones** guardadas con sus cifras). Los archivos sueltos de versiones anteriores se incorporan al arrancar y se borran.
 - `collections\<huella>\`: la caché del análisis de cada colección (`analysis.json` y `database.csv`). La huella sale de la carpeta de la colección.
 - `traceability.jsonl` (trazas).
-- Credenciales cifradas, caché de sistemas y cuotas de ScreenScraper, `media_cache\` y `media_backups\`.
+- Credenciales cifradas (ScreenScraper y RetroAchievements), caché de sistemas y cuotas de ScreenScraper, `media_cache\` (con las insignias y avatares de RetroAchievements en `media_cache\retroachievements`) y `media_backups\`.
+- `retroachievements.json`: resultado del cotejo con RetroAchievements (qué ROMs tienen logros, sistemas cotejados y tu progreso). No se escribe nada de esto en los gamelists.
 - `screenscraper_genres.json` (nombres de género en inglés, descargados la primera vez que usas la interfaz en inglés).
 - `rom_languages.json` y `curation*.json` (reglas, supracategorías, perfiles, idiomas).
 - `dats\` (bases de datos de hashes, importadas e índice) y `dat_imports.json`.

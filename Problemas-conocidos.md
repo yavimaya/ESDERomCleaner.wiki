@@ -4,7 +4,8 @@ El programa es una **versión alpha**: puede fallar de formas que aún no se han
 
 ## Sin probar contra datos reales
 
-- La búsqueda por nombre en ScreenScraper, la lectura de la cuenta y los idiomas de las ROMs.
+- La búsqueda por nombre en ScreenScraper (incluidas las **aproximaciones por nombre** y la lectura de sus resultados), la lectura de la cuenta y los idiomas de las ROMs.
+- Toda la integración con [[RetroAchievements]]: ids de consola, hashes de algunos sistemas (sobre todo discos), progreso del usuario y los campos de cada logro. Los `.chd` con `cdfl`, `zstd` o `huff`, o con padre, no se pueden leer para el hash.
 - La descarga de todos los DAT, la importación de DAT de GoodTools y los DAT XML de emuladores distintos de MAME y FBNeo.
 - Los flujos de *Añadir ROMs* con colecciones muy grandes.
 

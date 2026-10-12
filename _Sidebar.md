@@ -8,6 +8,7 @@
 - [[Añadir ROMs]]
 - [[Bases de datos de ROMs]]
 - [[Scrapeo con ScreenScraper]]
+- [[RetroAchievements]]
 - [[Curado del romset]]
 - [[Clonar a otra carpeta o SD]]
 - [[Carpetas y datos de la aplicación]]

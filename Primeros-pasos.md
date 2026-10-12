@@ -5,6 +5,8 @@
 - Windows 10/11 de 64 bits.
 - Para scrapear: una cuenta de [ScreenScraper](https://www.screenscraper.fr/) y las credenciales de desarrollador (ID y contraseña) que su API exige. Se piden desde la propia aplicación y se guardan cifradas (DPAPI).
 
+- Opcional, para ver los logros: una cuenta de [RetroAchievements](https://retroachievements.org/) y su **clave de la Web API** (ver [[RetroAchievements]]).
+
 ## Instalación
 
 1. Descarga `ESDERomCleaner-<versión>-win-x64.exe` desde [Releases](https://github.com/yavimaya/ESDERomCleaner/releases). No hace falta instalar .NET ni 7-Zip: el ejecutable lo lleva todo.
