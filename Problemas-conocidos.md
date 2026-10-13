@@ -9,6 +9,10 @@ El programa es una **versión alpha**: puede fallar de formas que aún no se han
 - La descarga de todos los DAT, la importación de DAT de GoodTools y los DAT XML de emuladores distintos de MAME y FBNeo.
 - Los flujos de *Añadir ROMs* con colecciones muy grandes.
 
+## ScreenScraper lento
+
+A veces ScreenScraper tarda muchísimo en contestar (de 60 a 90 s) a varias consultas a la vez; las que superan los 90 s se anotan como error y esa ROM se omite. La CPU se queda al 0 % porque la aplicación solo espera la red. Vuelve a lanzar la descarga (se reanuda) o prueba con menos hilos. El **Registro…** de la descarga masiva indica qué consulta está esperando y cuánto tarda.
+
 ## Identificación de ROMs
 
 - Los `.chd`, `.rvz`, `.gcz` y `.wbfs` no se identifican por hash (el hash interno no coincide con los DAT): solo por extensión.

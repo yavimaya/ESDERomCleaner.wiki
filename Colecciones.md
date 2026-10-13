@@ -1,6 +1,6 @@
 # Colecciones
 
-Menú **Colecciones**. Para analizar una carpeta hace falta una **colección**: un nombre, la carpeta raíz (la que contiene `Roms` y `ES-DE`) y un comentario. Al arrancar no hay ninguna cargada: hasta que cargues o crees una, **Analizar colección** está desactivado y el título de las ventanas dice «Crea o selecciona una colección».
+Menú **Colecciones**. Para analizar una carpeta hace falta una **colección**: un nombre, la carpeta raíz (la que contiene `Roms` y `ES-DE`) y un comentario. Al arrancar no hay ninguna cargada: hasta que cargues o crees una, **Listar colección** está desactivado y el título de las ventanas dice «Crea o selecciona una colección».
 
 ## Crear, cargar y editar
 
@@ -14,8 +14,8 @@ Menú **Colecciones**. Para analizar una carpeta hace falta una **colección**: 
 
 La colección anterior se «descarga»: se vacía el formulario y la memoria y se borran los temporales. Su análisis queda guardado en su propia caché (`collections\<huella>` dentro de la carpeta de datos), así que:
 
-- Si la colección ya se había analizado, se muestra al instante desde su caché (el estado indica la fecha). Pulsa **Re-analizar colección** si cambiaste ROMs fuera del programa.
-- Si es nueva, el primer **Analizar colección** lo prepara todo (incluida la estructura de ES-DE si falta).
+- Si la colección ya se había analizado, se muestra al instante desde su caché (el estado indica la fecha). Pulsa **Re-listar colección** si cambiaste ROMs fuera del programa.
+- Si es nueva, el primer **Listar colección** lo prepara todo (incluida la estructura de ES-DE si falta).
 
 La caché guarda el análisis de cada colección y se actualiza cada vez que analizas o excluyes/borras ROMs.
 

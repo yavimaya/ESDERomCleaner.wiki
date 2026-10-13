@@ -1,12 +1,12 @@
 # Scrapeo con ScreenScraper
 
-Menú **Scrapeo**. Hace falta una cuenta de [ScreenScraper](https://www.screenscraper.fr/) y las credenciales de desarrollador: **Scrapeo › Credenciales de ScreenScraper…** (o **Alta en ScreenScraper…** si todavía no tienes cuenta). Las credenciales se guardan cifradas y nunca se escriben en trazas.
+Menú **Scrapeo** (la descarga masiva). Hace falta una cuenta de [ScreenScraper](https://www.screenscraper.fr/) y las credenciales de desarrollador: **Credenciales › Credenciales de ScreenScraper…** (o **Alta en ScreenScraper…** si todavía no tienes cuenta). Las credenciales se guardan cifradas y nunca se escriben en trazas.
 
 ## Una ROM
 
 Clic derecho sobre una ROM › *Scrapear con ScreenScraper…*. Consulta por hash (también dentro de `.zip`, `.7z` y `.rar`), muestra los metadatos y todos los medios disponibles, permite descargarlos para **compararlos** (imágenes, vídeos con sonido opcional) y elegir cuáles guardar en `downloaded_media`. Nada viene marcado de antemano y lo que se sustituye va a una copia de seguridad.
 
-En la pestaña **Elegir y guardar en la colección**: sin fila enfocada al abrirla; **Ctrl o Mayús + clic** seleccionan varias filas y **Espacio** (o la casilla, o el menú contextual) las marca o desmarca todas; **doble clic** en una fila la marca o desmarca; **Marcar todas** y **Limpiar** actúan sobre todas. **Scrapear** descarga y guarda lo marcado y **Cerrar** cierra el formulario.
+En la pestaña **Elegir y guardar en la colección** cada medio (el de tu colección y el candidato) va en su panel con marco, con el casillero de sonido encima (solo se habilita con un vídeo); un medio idéntico al de la colección (mismo MD5) se omite y se muestra ese mismo archivo. **Doble clic** sobre un medio abre una ventana grande con solo ese medio, y doble clic en el candidato lo descarga para compararlo. Se abre con la primera fila seleccionada; **Ctrl o Mayús + clic** seleccionan varias filas y **Espacio** (o la casilla, o el menú contextual) las marca o desmarca todas; **doble clic** en una fila la marca o desmarca; **Marcar todas** y **Limpiar** actúan sobre todas. **Scrapear** (solo activo con algo marcado) descarga y guarda lo marcado y **Cerrar** cierra el formulario. Si la región de la ROM es desconocida, los medios se ordenan wor, eu, us y jp.
 
 ### Aproximaciones por nombre
 
@@ -19,18 +19,18 @@ Antes de descargar pide confirmación: lo que la ROM ya tenga se sustituye (con 
 
 ## Descarga masiva
 
-**Scrapeo › Descarga masiva de medios…**: elige sistemas, carpetas de medios, vídeo normalizado u original, qué hacer si ya existe (no tocar, sobrescribir siempre o solo si cambia el tamaño; con «no sobrescribir», los **metadatos** solo se piden y escriben para los juegos que aún no tienen descripción ni categoría), **metadatos** (nombre, descripción, valoración, fecha, desarrollador, editor, categoría, jugadores) e **idiomas** (para el curado).
+**Scrapeo › Descarga masiva de medios…**: elige sistemas, carpetas de medios, vídeo normalizado u original, **metadatos** (nombre, descripción, valoración, fecha, desarrollador, editor, categoría, jugadores) e **idiomas** (para el curado). Junto a cada elemento (menos los idiomas) eliges qué hacer si ya existe en destino: **Siempre** sustituir, **Nuevo es menor** (por defecto: solo si el nuevo pesa menos) o **Nuevo es mayor**; en los metadatos se compara la longitud de la descripción. Lo sustituido no se copia aparte.
 
-- Casillas para aplicarlo solo a las ROMs **sin categoría** o **sin imagen o vídeo**.
+- Casilla para aplicarlo solo a las ROMs **sin imagen o vídeo**. En cada sistema aparece su icono.
 - Usa tantos hilos como permita tu membresía de ScreenScraper.
 - Se puede reanudar: sin sobrescribir, no vuelve a consultar lo que ya está completo.
 - Se detiene ante errores de cuota o bloqueo.
-- Muestra el porcentaje total, el tiempo restante y, al terminar, el espacio ahorrado o añadido por tipo de medio.
-- La lista de incidencias recoge también los medios que ScreenScraper no tiene para una ROM («Medio no disponible»).
-- El botón **Registro…** abre una ventana con todo lo que hace el proceso en directo (qué existe en destino, qué se pide, qué se descarga o se omite y el resultado de cada ROM). Se filtra con expresiones regulares (por ejemplo `guardados [1-9]` para ver solo las ROMs de las que se descargó algo), «Live» sigue el final o congela la vista, y se puede copiar o guardar.
+- Muestra el porcentaje total y, al terminar, el espacio ahorrado o añadido por tipo de medio. El **tiempo** y el **tiempo restante** van en la barra inferior, a la derecha, junto al uso de **CPU** del proceso.
+- La lista de incidencias recoge también los medios que ScreenScraper no tiene para una ROM («Medio no disponible»). **Doble clic en una incidencia** abre el scrapeo de esa ROM sin cerrar la descarga masiva (solo cuando no hay una descarga en marcha); al volver se quitan las incidencias que ya se han resuelto.
+- El botón **Registro…** abre una ventana con todo lo que hace el proceso en directo (qué existe en destino, qué se pide, el cálculo de cada hash, cada consulta a ScreenScraper con su duración y aviso si es lenta, las esperas por límite de peticiones, qué se descarga o se omite y el resultado de cada ROM, incluidas las que acaban en error). Se filtra con expresiones regulares (por ejemplo `guardados [1-9]` para ver solo las ROMs de las que se descargó algo), «Live» sigue el final o congela la vista, y se puede copiar o guardar.
 - Al cerrar la ventana, si hubo cambios, se vuelve a analizar la colección para ver las categorías y medios nuevos.
 
-Para saber qué ROMs tienen logros, mira [[RetroAchievements]] (también en el menú **Scrapeo**).
+Para saber qué ROMs tienen logros, mira [[RetroAchievements]] (menú **RetroAchievements**).
 
 Los formularios de Categorizar y de la descarga masiva muestran las **peticiones de hoy** a ScreenScraper frente al límite diario de tu cuenta, actualizadas con cada petición.
 

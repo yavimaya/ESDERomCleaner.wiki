@@ -1,10 +1,21 @@
 # Ventana principal
 
+## Menús
+
+Opciones · Colecciones · Añadir ROMs · Curado · Scrapeo · RetroAchievements · Credenciales · Trazabilidad · Ayuda.
+
+- **Sin colección cargada** solo se ve el menú y un mensaje centrado («Seleccione o cree una nueva colección»). **Añadir ROMs, Curado, Scrapeo y RetroAchievements** no se muestran hasta que haya una colección cargada, y en *Opciones* se deshabilitan *Crear gamelists desde las ROMs…* y *Mostrar sistemas accesorios*.
+- **Credenciales** reúne las de ScreenScraper (y el alta) y, tras una línea, las de RetroAchievements.
+- **Scrapeo** contiene la descarga masiva y **RetroAchievements** sus opciones (buscar logros, mostrar solo ROMs con logros).
+- El botón principal se llama **Listar colección** (y **Re-listar colección** cuando ya está listada).
+
 ## Panel «Sistema»
 
-El desplegable de sistemas va acompañado del icono del sistema (iconos pixel art de libretro, licencia CC BY 4.0), el número de ROMs encontradas y los **huecos**: cuántos juegos no tienen **categoría**, **imagen** o **vídeo**, en el sistema y, más abajo, en toda la colección. Lo que es distinto de 0 sale en rojo y negrita. Pulsa cualquiera de las dos líneas para scrapear justo lo que falta (metadatos, imagen y vídeo, solo imagen o solo vídeo).
+El desplegable de sistemas va acompañado del icono del sistema (iconos pixel art de libretro, licencia CC BY 4.0), el número de ROMs encontradas y los **huecos**: cuántos juegos no tienen **categoría**, **imagen** (ninguna de las imágenes que lee ES-DE) o **vídeo**, en el sistema y, más abajo, en toda la colección. Lo que es distinto de 0 sale en rojo y negrita. Pulsa cualquiera de las dos líneas para scrapear justo lo que falta (metadatos, imagen y vídeo, solo imagen o solo vídeo).
 
-La imagen que se comprueba y se muestra la eliges en **Opciones › Imagen por defecto** (miximage, carátulas, caja 3D, capturas, etc.).
+La imagen que se muestra en el panel la eliges en **Opciones › Imagen por defecto** (miximage, carátulas, caja 3D, capturas, etc.). Si una ROM no la tiene, el panel prueba por orden: carátula frontal, caja 3D, pantalla de título, captura de pantalla, soporte físico, logo, carátula trasera, fan art e imagen personalizada, y muestra la primera que encuentre.
+
+Tras listar, si hay huecos, un aviso (**Huecos de la colección**) los resume por sistema con su icono; al dejar el ratón unos instantes sobre un número aparece una ventanita con los archivos que lo forman.
 
 ## Buscar
 
@@ -12,7 +23,7 @@ Escribe al menos 3 caracteres. Se busca en el nombre del juego, el del archivo y
 
 ## Imagen y vídeo
 
-Un clic sobre la imagen o el vídeo pasa al siguiente medio de la ROM (la imagen por defecto, el resto de imágenes y al final el vídeo). Un doble clic lo abre en una ventana grande (flechas para cambiar, espacio para pausar el vídeo, Esc para cerrar). El vídeo salta tras 4 segundos y va sin sonido mientras haya otra ventana de la aplicación abierta.
+Un clic sobre la imagen o el vídeo pasa al siguiente medio de la ROM (la imagen por defecto, el resto de imágenes y al final el vídeo). Un doble clic lo abre en una ventana grande (flechas para cambiar, espacio para pausar el vídeo, Esc para cerrar). El vídeo se pinta en un control propio (la miniatura de la barra de tareas muestra todo el formulario). El vídeo salta tras 4 segundos y va sin sonido mientras haya otra ventana de la aplicación abierta.
 
 ## Seleccionar, excluir y eliminar
 

@@ -21,7 +21,7 @@ Solo se crean las carpetas que faltan; nunca se toca lo que ya existe.
 
 ## Crear o ampliar los gamelists
 
-El análisis solo lista los juegos que figuran en un `gamelist.xml`. Si copias ROMs a `Roms\<sistema>`, al pulsar **Analizar colección** (o desde *Opciones › Crear gamelists desde las ROMs…*) la aplicación detecta las que faltan y te muestra, por sistema, cuántas se añadirían:
+El análisis solo lista los juegos que figuran en un `gamelist.xml`. Si copias ROMs a `Roms\<sistema>`, al pulsar **Listar colección** (o desde *Opciones › Crear gamelists desde las ROMs…*) la aplicación detecta las que faltan y te muestra, por sistema, cuántas se añadirían:
 
 - Sistema sin gamelist: se crea uno nuevo.
 - Sistema con gamelist: solo se añaden las ROMs que no figuran, sin tocar el resto del archivo (escritura atómica y, si lo tienes activado, copia de seguridad).

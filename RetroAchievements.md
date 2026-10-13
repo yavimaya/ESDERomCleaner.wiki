@@ -8,11 +8,11 @@ Integración con [RetroAchievements](https://retroachievements.org/) para saber 
 
 Hace falta tu **usuario** de RetroAchievements y la **clave de la Web API** (no la contraseña de la cuenta: la API no la admite). La clave se copia de tu perfil: *retroachievements.org › Ajustes › Claves (Web API Key)*.
 
-**Scrapeo › Credenciales de RetroAchievements…** (el botón *Abrir mis claves* te lleva a esa página). Se guardan cifradas con DPAPI, solo en tu equipo, y nunca se escriben en trazas. En el diálogo aparecen tu avatar, tu nombre, tu puesto en la clasificación y tus puntos hardcore y softcore.
+**Credenciales › Credenciales de RetroAchievements…** (el botón *Abrir mis claves* te lleva a esa página). Se guardan cifradas con DPAPI, solo en tu equipo, y nunca se escriben en trazas. En el diálogo aparecen tu avatar, tu nombre, tu puesto en la clasificación y tus puntos hardcore y softcore.
 
 ## Buscar logros (cotejo)
 
-**Scrapeo › Buscar logros de RetroAchievements…**: marca los sistemas que quieras cotejar. La aplicación descarga de RetroAchievements los juegos con logros de cada consola y los empareja con tus ROMs:
+**RetroAchievements › Buscar logros de RetroAchievements…**: marca los sistemas que quieras cotejar. La aplicación descarga de RetroAchievements los juegos con logros de cada consola y los empareja con tus ROMs:
 
 - **Por hash** (seguro), cuando se puede calcular el mismo hash que usa RetroAchievements:
   - cartuchos: NES, SNES, Mega Drive, Master System, Game Gear, Game Boy / Color / Advance, N64, PC Engine, Lynx, Atari 7800, Neo Geo Pocket, Virtual Boy, WonderSwan y otros;
@@ -30,7 +30,7 @@ Límites del hash: los `.chd` con códecs `cdfl`, `zstd` o `huff`, o con padre, 
 - **Panel de datos** de la ROM enfocada: *RETROACHIEVEMENTS: N logros · P puntos · conseguidos X*, o *sin logros*.
 - **Clic derecho › Ver logros de RetroAchievements…**: lista con la insignia, el título, la descripción, los puntos, cuántos jugadores lo tienen, el modo en que lo conseguiste (**Hardcore** en dorado, **Softcore** en verde) y la fecha. Botones de opción **Todos / Conseguidos / Pendientes** con su recuento, tu avatar y tu puesto y puntos arriba.
   - Doble clic o menú contextual en un logro: detalle (insignia grande, rareza, tipo, autor, fechas) y enlace a su página.
-- **Scrapeo › Mostrar solo ROMs con logros**: filtra la lista principal (hay que haber cotejado antes).
+- **RetroAchievements › Mostrar solo ROMs con logros**: filtra la lista principal (hay que haber cotejado antes).
 
 ## En el curado
 

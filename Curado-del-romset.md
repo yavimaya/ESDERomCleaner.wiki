@@ -9,7 +9,7 @@ Menú **Curado › Reglas de curado (análisis)…**. Análisis de solo lectura 
 - **Excluir de la colección**: con el menú contextual (o el botón) sobre las candidatas seleccionadas se marcan `nogamecount` y `nomultiscrape` en su gamelist y desaparecen de la lista y de la ventana principal; no se borra nada.
 - **Perfiles**: guarda y recupera tus selecciones, exclusiones y supracategorías.
 - **Exportar CSV** de las candidatas.
-- **Eliminar candidatas**: el botón actúa sobre todo lo marcado y el menú contextual, solo sobre las candidatas seleccionadas. Muestran la misma confirmación que el borrado de la ventana principal (**BORRAR** / **Cancelar**) y usan su mismo flujo de borrado seguro.
+- **Eliminar candidatas**: el botón actúa sobre todo lo marcado y el menú contextual, solo sobre las candidatas seleccionadas. Hacen todo **dentro del formulario de curado**: un solo aviso con las cifras exactas (ROMs, accesorios, media de ES-DE, gamelists y espacio) con **BORRAR** / **Cancelar**, el avance en la línea inferior y el resultado sobre el propio curado. El re-listado de la ventana principal se lanza en segundo plano y sin avisos, y las ROMs borradas desaparecen de las reglas al instante. Usan el mismo flujo de borrado seguro que la ventana principal.
 
 ## Borrado seguro
 
