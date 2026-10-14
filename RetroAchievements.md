@@ -35,3 +35,12 @@ Límites del hash: los `.chd` con códecs `cdfl`, `zstd` o `huff`, o con padre, 
 ## En el curado
 
 Regla **Sin logros (RetroAchievements)** en [[Curado del romset]]: señala como candidatas las ROMs de los sistemas ya cotejados que no tienen ningún juego con logros. Las identificadas por nombre cuentan como que tienen logros, para no descartar por un posible error.
+
+## Sistema custom «RetroAchievements»
+
+**RetroAchievements › Crear sistema custom con las ROMs con logros…** crea una **colección personalizada de ES-DE** (`ES-DE\collections\custom-RetroAchievements.cfg`) con las ROMs cotejadas **por hash**. El archivo solo lista rutas (`%ROMPATH%/sistema/archivo`, una por línea): **no copia ni mueve** ROMs, gamelists ni medios, y ES-DE sigue leyendo todo de cada sistema.
+
+- Antes de crearla se pregunta si quieres **repetir el cotejo** para descubrir ROMs nuevas (indicando la fecha del último análisis) o usar el último.
+- Se mantiene al día: cada vez que terminas un cotejo, si el sistema custom existe se regenera.
+- En esta aplicación aparece al final de la lista de sistemas, con una marca delante y el icono de RetroAchievements.
+- En **ES-DE** hay que activarlo en *Ajustes de colecciones de juegos › Editar colecciones personalizadas*. Si tu tema no tiene una carpeta para la colección, ES-DE puede mostrarla sin título ni imagen (ver [[Problemas conocidos]]).

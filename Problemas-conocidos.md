@@ -13,6 +13,12 @@ El programa es una **versión alpha**: puede fallar de formas que aún no se han
 
 A veces ScreenScraper tarda muchísimo en contestar (de 60 a 90 s) a varias consultas a la vez; las que superan los 90 s se anotan como error y esa ROM se omite. La CPU se queda al 0 % porque la aplicación solo espera la red. Vuelve a lanzar la descarga (se reanuda) o prueba con menos hilos. El **Registro…** de la descarga masiva indica qué consulta está esperando y cuánto tarda.
 
+## Sistemas custom y temas de ES-DE
+
+- ES-DE solo muestra el título y la imagen de una colección personalizada si el **tema** que usas tiene una carpeta para ella. Con temas como *art-book-next-es-de* una colección nueva (por ejemplo la de RetroAchievements) puede verse sin título ni fondo hasta que el tema la incluya; la aplicación todavía **no crea esa carpeta de tema**.
+- El `.cfg` de una colección personalizada es solo una lista de rutas; no admite texto añadido al nombre de cada juego (por ejemplo el sistema de origen entre paréntesis).
+- No todas las versiones de ES-DE conocen todos los sistemas: por ejemplo `gamecom` (Tiger Game.com) se añadió en la 3.0.3 y solo para Android. Si una carpeta de la colección no aparece en tu ES-DE, comprueba que tu versión la reconoce.
+
 ## Identificación de ROMs
 
 - Los `.chd`, `.rvz`, `.gcz` y `.wbfs` no se identifican por hash (el hash interno no coincide con los DAT): solo por extensión.

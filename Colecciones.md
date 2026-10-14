@@ -5,10 +5,10 @@ Menú **Colecciones**. Para analizar una carpeta hace falta una **colección**: 
 ## Crear, cargar y editar
 
 - **Crear colección…**: eliges la carpeta con *Examinar…* (puedes crear una nueva), un nombre (por defecto el de la carpeta) y un comentario. La carpeta **no se puede cambiar después**. Al crearla se pregunta si quieres cambiar a ella.
-- **Lista de colecciones**: pulsa una para cargarla. Cada una muestra sus sistemas, ROMs y tamaño del último análisis (o «sin analizar»); el comentario aparece al pasar el ratón.
+- **Lista de colecciones**: aparecen en un panel con una tarjeta por colección (icono de carpeta, nombre y cifras); la cargada se resalta. Pulsa una para cargarla. Cada una muestra sus sistemas, ROMs y tamaño del último análisis (o «sin analizar»); el comentario aparece al pasar el ratón.
 - **Editar nombre y comentario…**: sobre la colección cargada.
 - **Guardar colección**: solo está activa con una colección cargada.
-- **Eliminar colección**: la quita de la lista y borra su caché de análisis. **No borra ningún archivo de la colección.**
+- **Eliminar colección**: siempre la quita de la lista y borra sus datos de la aplicación (caché del análisis y temporales). Por defecto **no borra ningún archivo de la colección**; ver [Eliminar una colección](#eliminar-una-colección).
 
 ## Qué pasa al cambiar de colección
 
@@ -25,3 +25,18 @@ La caché guarda el análisis de cada colección y se actualiza cada vez que ana
 - **Clonar colección…**: ver [[Clonar a otra carpeta o SD]].
 
 El título de todas las ventanas muestra la colección cargada y su ruta.
+
+## Eliminar una colección
+
+**Colecciones › Eliminar colección** abre una confirmación con la colección y su ruta, y dos casillas:
+
+- **Borrar también la carpeta de ROMs**: borra `Roms` con todos sus sistemas.
+- **Borrar también la estructura de ES-DE**: borra la carpeta `ES-DE` (gamelists y medios descargados).
+
+Con las dos marcadas se borra todo. Al marcar cualquiera de ellas se pide una segunda confirmación («¿Estás seguro?»). El borrado **no pasa por la Papelera** y se hace archivo a archivo con barra de progreso: la cabecera pasa a «Eliminando…» con una animación y, al terminar, muestra cuántos archivos y cuánto espacio se han borrado (o los errores, si los hubo).
+
+Por seguridad no se borra desde la raíz de una unidad, ni si otra colección guardada comparte o contiene esa carpeta, ni si hay enlaces simbólicos o uniones.
+
+## Una carpeta, una colección
+
+Dos colecciones no pueden usar la misma carpeta ni compartir la carpeta con la estructura ES-DE (se mezclarían al analizar, scrapear o borrar). Se comparan las rutas ya resueltas, así que dos rutas distintas a la misma carpeta también se detectan. Un nombre repetido tampoco se admite.

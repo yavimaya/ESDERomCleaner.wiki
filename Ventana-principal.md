@@ -30,3 +30,13 @@ Un clic sobre la imagen o el vídeo pasa al siguiente medio de la ROM (la imagen
 - **Seleccionar** y **Deseleccionar** marcan o desmarcan las ROMs visibles.
 - **Excluir seleccionados** pone `nogamecount` y `nomultiscrape` en `true` en el gamelist de esas ROMs: ES-DE las deja fuera de su contador y del multiscrapeo, y esta aplicación tampoco las lista ni las cuenta. Se pueden revertir editando el `gamelist.xml`.
 - **Eliminar Seleccionadas** pide una confirmación con el resumen de lo que se borrará (ROMs, accesorios, medios y gamelists) y es **permanente**.
+
+## Cabecera y cifras
+
+La ventana lleva una cabecera con el chip de la aplicación, el nombre y, debajo, la colección cargada, su ruta y la versión (o la invitación a crear o elegir una). El título de la ventana de Windows queda solo con el nombre. Encima de la línea de estado, los **sistemas** y las **ROMs** de la colección aparecen destacados con cifras grandes y un subrayado dorado; debajo siguen las ambiguas, los ficheros, el tamaño de las ROMs y el de los medios.
+
+## ROMs seleccionadas y eliminación
+
+- El cuadro **ROMs seleccionadas** abre una tabla con todas las marcadas, ordenada por sistema, con su icono, el tamaño de la ROM y el de sus medios y una casilla para desmarcar. Al desmarcar, la ROM sale de la selección al instante pero la fila se queda hasta que cierras la ventana; el doble clic marca o desmarca. Solo se cierra con *Cerrar*.
+- **Eliminar Seleccionadas** (el botón se ve en rojo suave cuando está activo) abre la confirmación con el resumen de lo que se borrará. El botón **Ver ficheros** abre esa misma tabla para desmarcar ROMs; al cerrarla, el borrado se recalcula con las que quedan.
+- Al pulsar **BORRAR** la confirmación no se cierra: se queda con la cabecera «Eliminando…» y una papelera animada (caen un cartucho, una hoja, una imagen y un vídeo) mientras se borra. Al terminar muestra el resumen del resultado.

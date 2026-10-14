@@ -56,3 +56,15 @@ Niveles: sin compresión (almacenar), rápida, normal y máxima. El formato se a
 - Selecciona varias filas (Ctrl o Mayús) y pulsa **Supr**, haz doble clic, usa **Quitar seleccionadas** o el menú contextual.
 - Menú contextual (clic derecho): **Asignar a carpeta** (todas las carpetas, o *Buscar carpeta…*) y **Quitar de la lista**. Solo afecta a las filas seleccionadas de la lista donde pulsas.
 - **Vaciar listas** pide confirmación y limpia los temporales.
+
+## Curar y añadir
+
+El botón **Curar y añadir** (naranja) abre el formulario de [[curado|Curado del romset]] pero **solo sobre las ROMs identificadas** del formulario, antes de meterlas en la colección. Como las ROMs nuevas aún no tienen categoría, la aplicación las **categoriza de forma temporal** consultando a ScreenScraper por el hash de cada archivo (con una ventana de progreso y un papiro que se va escribiendo). Ese resultado **no se escribe en ningún gamelist**: queda en memoria y se reutiliza si vuelves a abrir el curado. Lo que descartes en el curado se quita de la lista y el resto se añade con **Añadir a la colección**. Hacen falta las credenciales de ScreenScraper.
+
+## Comprobaciones previas
+
+Las acciones que necesitan algo que quizá falte lo comprueban antes de abrir el formulario o de empezar: bases de datos de ROMs descargadas, credenciales de ScreenScraper o de RetroAchievements y conexión a internet. Si falta algo, un aviso naranja explica qué ocurre y qué puedes hacer (descargar las bases de datos, registrar las credenciales o darte de alta, reintentar o continuar de todos modos si la comprobación de la red falla pero tienes conexión).
+
+## Aspecto
+
+El formulario lleva la cabecera común con el chip de la aplicación y un «+» verde: el icono está quieto y el «+» late como un corazón solo mientras se están añadiendo las ROMs. Las tablas llevan marco, filas alternas y la columna **Destino** con el icono de cada sistema; abajo se muestran las peticiones del día a ScreenScraper y el uso de CPU.
