@@ -40,3 +40,7 @@ La ventana lleva una cabecera con el chip de la aplicación, el nombre y, debajo
 - El cuadro **ROMs seleccionadas** abre una tabla con todas las marcadas, ordenada por sistema, con su icono, el tamaño de la ROM y el de sus medios y una casilla para desmarcar. Al desmarcar, la ROM sale de la selección al instante pero la fila se queda hasta que cierras la ventana; el doble clic marca o desmarca. Solo se cierra con *Cerrar*.
 - **Eliminar Seleccionadas** (el botón se ve en rojo suave cuando está activo) abre la confirmación con el resumen de lo que se borrará. El botón **Ver ficheros** abre esa misma tabla para desmarcar ROMs; al cerrarla, el borrado se recalcula con las que quedan.
 - Al pulsar **BORRAR** la confirmación no se cierra: se queda con la cabecera «Eliminando…» y una papelera animada (caen un cartucho, una hoja, una imagen y un vídeo) mientras se borra. Al terminar muestra el resumen del resultado.
+
+## Barra inferior
+
+Muestra las cuentas con las que trabaja la aplicación, cada una con su logo y el usuario: **ScreenScraper** (o *Invitado* si no hay usuario guardado) y **RetroAchievements** (o *Sin conectar*), y a la derecha el uso de CPU. Con la cuenta de invitado de ScreenScraper, las peticiones del día llevan el añadido «(Invitado)».

@@ -12,6 +12,7 @@ Por defecto `%LOCALAPPDATA%\ESDERomCleaner`. Se cambia en **Opciones › Carpeta
 - `screenscraper_genres.json` (nombres de género en inglés, descargados la primera vez que usas la interfaz en inglés).
 - `rom_languages.json` y `curation*.json` (reglas, supracategorías, perfiles, idiomas).
 - `dats\` (bases de datos de hashes, importadas e índice) y `dat_imports.json`.
+- `catver\` (los `catver.ini` de MAME que se descargan para categorizar arcade sin ScreenScraper).
 
 Al cambiarla **no se mueven** los datos actuales. Si la nueva está vacía, la aplicación pide confirmación y crea los archivos mínimos de trabajo (carpetas `dats`, `media_cache`, `media_backups` y los ajustes actuales). Si ya contiene datos de la aplicación, los usa y conviene reiniciar para cargar sus ajustes. El archivo `folders.json` (donde se guarda esta elección) siempre vive en la carpeta por defecto.
 

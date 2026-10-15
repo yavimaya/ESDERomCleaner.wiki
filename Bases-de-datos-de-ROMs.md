@@ -15,9 +15,14 @@ Las ROMs se identifican con DAT (listas de hashes). Orígenes:
 
 Los DAT descargables vienen del repositorio [libretro-database](https://github.com/libretro/libretro-database). No hay un origen oficial y estable para descargar los de GoodTools: se importan desde un archivo.
 
-## Elegir qué orígenes se usan
+## Elegir qué DAT se usan
 
-Las casillas **Usar** activan o desactivan cada origen. Solo se descarga e identifica con los marcados.
+La tabla está **agrupada por origen**: una fila por clase (No-Intro, Redump, TOSEC, MAME, FBNeo, Otras) con cuántos de sus DAT están en uso (*N de M*) y debajo cada DAT con su casilla.
+
+- Marca o desmarca un **DAT concreto** con su casilla, con doble clic en la fila o con el menú contextual (*Activar seleccionadas* / *Desactivar seleccionadas*, para una o varias filas).
+- La casilla de una clase queda **a medias** si solo están activos algunos de sus DAT; un clic la deja completa.
+- Doble clic en una fila de clase la pliega o despliega. Los DAT desactivados se ven en gris y no se descargan ni se usan para identificar.
+- En *Añadir ROMs* se indica cuántos DAT se usan (y cuál, si solo hay uno). Con un proceso en marcha no se pueden cambiar.
 
 ## Descargar
 
@@ -26,6 +31,10 @@ Las casillas **Usar** activan o desactivan cada origen. Solo se descarga e ident
 ## Importar un DAT propio
 
 **Importar DAT…** admite varios archivos. Para cada uno se indica nombre, origen, las carpetas de ES-DE a las que corresponde y si se identifica por el nombre del archivo (arcade) en lugar de por hash. Se leen el formato de texto de clrmamepro y los XML tipo Logiqx y `-listxml` de MAME. **Quitar importada** borra solo la copia de la aplicación.
+
+## Categorías de MAME
+
+Cada DAT de MAME tiene su `catver.ini` (de los repositorios de libretro de su versión) para categorizar las ROMs de arcade sin consultar a ScreenScraper al *Curar y añadir*. Solo se descarga si ese DAT está seleccionado (carpeta `catver\` de los datos de la aplicación).
 
 ## Índice
 
