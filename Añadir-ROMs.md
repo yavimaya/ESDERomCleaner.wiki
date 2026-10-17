@@ -21,7 +21,11 @@ Menú **Añadir ROMs › Añadir ROMs…**. Sirve para meter ROMs nuevas en la c
 2. **Nombre**: arcade (MAME, FBNeo) por el nombre del archivo, y sets de TOSEC o No-Intro cuyo nombre coincide con el del juego.
 3. **Extensión**: si es de un solo sistema, o si solo uno de los posibles tiene carpeta en tu colección. Las extensiones genéricas (`.zip`, `.7z`, `.bin`, `.iso`, `.chd`…) no deciden nada.
 
+4. **Contenido (arcade)**: si un set de MAME o FBNeo tiene otro nombre (renombrado), se lee solo la cabecera del zip o 7z y se cuenta, para cada juego de los DAT, cuántas de sus ROMs lleva el archivo (por CRC y tamaño, sin descomprimir). Gana el que más reúne y, a igualdad, el que menos ROMs de más tiene y el padre antes que un clon. **Solo se acepta con el 100 %**; si no, la ROM queda en *Desconocidas* con la mejor coincidencia y su porcentaje en la columna del método.
+
 Cuando hay varias carpetas posibles (`megadrive`, `genesis`, `megadrivejp`…) se usa siempre la **genérica** del sistema (la primera). Lo que no es una ROM (xml, imágenes, vídeos, partidas guardadas, textos…) se descarta sin más.
+
+**Nombre en arcade:** al guardar una ROM de arcade, el archivo toma el **nombre del juego en el DAT** con el que se identificó (el nombre corto que esperan los emuladores y ScreenScraper), siempre que sea un nombre de set válido (sin espacios) y difiera del original; si no, se conserva el original.
 
 ## Duplicadas
 
@@ -65,11 +69,16 @@ Se elige en **Opciones › Cómo guardar las ROMs…** (menú superior del formu
 
 Niveles: sin compresión (almacenar), rápida, normal y máxima. El formato se ajusta a lo que admita el sistema según su `systeminfo.txt`: si no admite 7z, se guarda en zip; si no admite zip, sin comprimir. La fila lo indica. Con **Mover** se borran los originales; no se sobrescribe nada que ya exista.
 
+**Carpetas de MAME (`mame`, `mame-advmame`…):** nunca se crea un 7z, aunque lo hayas pedido, porque los cores de MAME (MAME 2003-Plus, MAME 2010…) solo leen **zip**: con un `.7z` el core no encuentra ninguna ROM y dice «Required files are missing». Las demás carpetas de arcade (FBNeo…) admiten 7z.
+
 ## Manejar las listas
 
 - Selecciona varias filas (Ctrl o Mayús, o **Ctrl+A** para toda la lista de la pestaña activa) y pulsa **Supr**, haz doble clic, usa **Quitar seleccionadas** o el menú contextual.
 - Menú contextual (clic derecho): **Asignar a carpeta** (todas las carpetas, o *Buscar carpeta…*), **Re-identificar** y **Quitar de la lista**. Para pasar todas las desconocidas a una carpeta de golpe: Ctrl+A en *Desconocidas*, clic derecho y *Asignar N a carpeta*.
 - Los cartuchos de PICO-8 con nombre `juego.p8.png` se reconocen como ROMs de `pico8` (el resto de `.png` se sigue ignorando como imagen).
+- **Asignar a carpeta** agrupa las carpetas por bloques (las candidatas de las ROMs elegidas, las que ya existen en la colección y el resto de sistemas de ES-DE) y se monta al desplegarlo, así que el menú aparece al instante. Con el botón derecho sobre la columna **Destino**, *Destino para todas* asigna la carpeta elegida a toda la lista, no solo a las seleccionadas.
+- **Ver ficheros**: abre el contenido del comprimido de la ROM elegida frente a los DAT (cada archivo con su tamaño y CRC, y la mejor coincidencia de arcade con cuántas de sus ROMs están). Solo se lee la cabecera del zip o 7z.
+- Los dos botones principales llevan una ayuda emergente que explica qué hace cada uno.
 - **Vaciar listas** pide confirmación y limpia los temporales.
 - Menú **Opciones**: *Cómo guardar las ROMs…*, *Bases de datos de ROMs…* (no se puede abrir mientras hay un proceso en marcha), *No añadir clones…*, *Añadir las nuevas cuando el duplicado es distinto* y *Mover los archivos en lugar de copiarlos*.
 

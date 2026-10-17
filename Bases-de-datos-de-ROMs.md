@@ -22,11 +22,12 @@ La tabla está **agrupada por origen**: una fila por clase (No-Intro, Redump, TO
 - Marca o desmarca un **DAT concreto** con su casilla, con doble clic en la fila o con el menú contextual (*Activar seleccionadas* / *Desactivar seleccionadas*, para una o varias filas).
 - La casilla de una clase queda **a medias** si solo están activos algunos de sus DAT; un clic la deja completa.
 - Doble clic en una fila de clase la pliega o despliega. Los DAT desactivados se ven en gris y no se descargan ni se usan para identificar.
+- Al abrir, los grupos sin ningún DAT en uso salen **contraídos** y los que tienen alguno marcado, desplegados; después se respeta lo que despliegues o contraigas.
 - En *Añadir ROMs* se indica cuántos DAT se usan (y cuál, si solo hay uno). Con un proceso en marcha no se pueden cambiar.
 
 ## Descargar
 
-**Descargar las que faltan** y **Actualizar todas** descargan 4 DAT a la vez, con barra de progreso, porcentaje y velocidad (global y por DAT).
+**Descargar las que faltan** (solo los DAT activados que no están) y **Actualizar todas** (todos los descargables, estén activados o no; los importados no se pueden bajar) descargan 4 DAT a la vez, con barra de progreso, porcentaje y velocidad (global y por DAT).
 
 ## Importar un DAT propio
 

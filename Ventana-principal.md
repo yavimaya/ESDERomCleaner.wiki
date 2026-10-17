@@ -44,3 +44,7 @@ La ventana lleva una cabecera con el chip de la aplicación, el nombre y, debajo
 ## Barra inferior
 
 Muestra las cuentas con las que trabaja la aplicación, cada una con su logo y el usuario: **ScreenScraper** (o *Invitado* si no hay usuario guardado) y **RetroAchievements** (o *Sin conectar*), y a la derecha el uso de CPU. Con la cuenta de invitado de ScreenScraper, las peticiones del día llevan el añadido «(Invitado)».
+
+## Mientras se analiza
+
+Al terminar de listar las ROMs la lista ya se ve, pero aún se calculan los tamaños y los huecos (sin categoría, sin imagen y sin vídeo), que puede seguir un buen rato en segundo plano. Hasta que acaban, **toda la ventana principal queda bloqueada** (menús y buscador incluidos, salvo *Cancelar*) y se muestra un aviso, para que no parezca que ya se puede trabajar. Las ayudas emergentes de varias líneas se colocan dentro del área útil del monitor donde está el control.

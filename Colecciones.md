@@ -37,6 +37,14 @@ Con las dos marcadas se borra todo. Al marcar cualquiera de ellas se pide una se
 
 Por seguridad no se borra desde la raíz de una unidad, ni si otra colección guardada comparte o contiene esa carpeta, ni si hay enlaces simbólicos o uniones.
 
+## Eliminar un sistema completo
+
+El botón junto al desplegable de sistemas de la ventana principal (también el clic derecho en ese panel, en la lista de sistemas y en la pestaña *Sistemas* del resumen) borra **un sistema entero**: `Roms\<sistema>`, `ES-DE\gamelists\<sistema>` y `ES-DE\downloaded_media\<sistema>`. La confirmación lista las carpetas con sus recuentos y exige **escribir el nombre del sistema**; el botón de borrar solo se activa cuando coincide y el predeterminado (Intro) es *Cancelar*. En `Roms\<sistema>` la carpeta no se borra nunca (guarda `systeminfo.txt`): se borran los archivos de su raíz y, si lo marcas, sus subcarpetas; en los sistemas de arcade las subcarpetas (bios, cfg, CHDs…) se conservan. La casilla de medios viene desmarcada por defecto.
+
+## Limpiar huérfanos
+
+**Colecciones › Limpiar huérfanos** busca lo que quedó sin correspondencia con una ROM real de `Roms\<sistema>`: **medios** sueltos, **entradas `<game>`** de los gamelists y **carpetas de medios** de sistemas que ya no tienen ROMs. Las reglas son conservadoras: un medio solo es huérfano si ningún archivo ni carpeta del sistema comparte su ruta (sin extensión) y solo se miran las carpetas de medios que lee ES-DE. Un gamelist que se queda sin juegos se elimina entero. Se marca lo que se quiere borrar y hay que escribir **BORRAR**; al cerrar, se recalculan tamaños, contadores y huecos.
+
 ## Una carpeta, una colección
 
 Dos colecciones no pueden usar la misma carpeta ni compartir la carpeta con la estructura ES-DE (se mezclarían al analizar, scrapear o borrar). Se comparan las rutas ya resueltas, así que dos rutas distintas a la misma carpeta también se detectan. Un nombre repetido tampoco se admite.
