@@ -7,7 +7,7 @@ Opciones · Colecciones · Añadir ROMs · Curado · Scrapeo · RetroAchievement
 - **Sin colección cargada** solo se ve el menú y un mensaje centrado («Seleccione o cree una nueva colección»). **Añadir ROMs, Curado, Scrapeo y RetroAchievements** no se muestran hasta que haya una colección cargada, y en *Opciones* se deshabilitan *Crear gamelists desde las ROMs…* y *Mostrar sistemas accesorios*.
 - **Credenciales** reúne las de ScreenScraper (y el alta) y, tras una línea, las de RetroAchievements.
 - **Scrapeo** contiene la descarga masiva y **RetroAchievements** sus opciones (buscar logros, mostrar solo ROMs con logros).
-- El botón principal se llama **Listar colección** (y **Re-listar colección** cuando ya está listada).
+- El botón principal se llama **Listar colección** (y **Re-listar colección** cuando ya está listada). Mientras confirmas si cancelar una operación (análisis, descarga masiva, cotejo de RetroAchievements), esa operación se queda en pausa hasta que decides.
 
 ## Panel «Sistema»
 

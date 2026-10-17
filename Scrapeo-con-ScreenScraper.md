@@ -19,19 +19,21 @@ Antes de descargar pide confirmación: lo que la ROM ya tenga se sustituye (con 
 
 ## Descarga masiva
 
-**Scrapeo › Descarga masiva de medios…**: elige sistemas, carpetas de medios, vídeo normalizado u original, **metadatos** (nombre, descripción, valoración, fecha, desarrollador, editor, categoría, jugadores) e **idiomas** (para el curado). Junto a cada elemento (menos los idiomas) eliges qué hacer si ya existe en destino: **Siempre** sustituir, **Nuevo es menor** (por defecto: solo si el nuevo pesa menos) o **Nuevo es mayor**; en los metadatos se compara la longitud de la descripción. Lo sustituido no se copia aparte.
+**Scrapeo › Descarga masiva de medios…**: elige sistemas, carpetas de medios, vídeo normalizado u original, **metadatos** (nombre, descripción, valoración, fecha, desarrollador, editor, categoría, jugadores) e **idiomas** (para el curado). Junto a cada elemento (menos los idiomas) eliges qué hacer si ya existe en destino: **Siempre** sustituir, **Nuevo es menor** (por defecto: solo si el nuevo pesa menos) o **Nuevo es mayor**; en los metadatos se compara la longitud de la descripción. Lo sustituido no se copia aparte. Las opciones de cada elemento solo están activas si el elemento está marcado, y al pulsar el cuadro **Sobrescribir** se cambian todas a la vez en este orden: No, Siempre, Nuevo es menor, Nuevo es mayor. La cabecera de la lista de sistemas lleva una casilla **Todos** de tres estados (marcada, vacía o parcial) que marca o desmarca todos los sistemas, y la casilla **Todos** de los medios funciona igual. Al abrir la ventana con muchos sistemas aparece un aviso «Preparando…» hasta que se muestra.
 
 - Casilla para aplicarlo solo a las ROMs **sin imagen o vídeo**. En cada sistema aparece su icono.
 - Usa tantos hilos como permita tu membresía de ScreenScraper.
 - Se puede reanudar: sin sobrescribir, no vuelve a consultar lo que ya está completo.
 - Se detiene ante errores de cuota o bloqueo.
-- Muestra el porcentaje total y, al terminar, el espacio ahorrado o añadido por tipo de medio. El **tiempo** y el **tiempo restante** van en la barra inferior, a la derecha, junto al uso de **CPU** del proceso.
+- Muestra el porcentaje total y, al terminar, el espacio ahorrado o añadido por tipo de medio. El **tiempo** y el **tiempo restante** van en la barra inferior, tras la hora de la última lectura del servidor, y el uso de **CPU** del proceso queda solo en la esquina derecha.
 - La lista de incidencias recoge también los medios que ScreenScraper no tiene para una ROM («Medio no disponible»). **Doble clic en una incidencia** abre el scrapeo de esa ROM sin cerrar la descarga masiva (solo cuando no hay una descarga en marcha); al volver se quitan las incidencias que ya se han resuelto.
 - El botón **Registro…** abre una ventana con todo lo que hace el proceso en directo (qué existe en destino, qué se pide, el cálculo de cada hash, cada consulta a ScreenScraper con su duración y aviso si es lenta, las esperas por límite de peticiones, qué se descarga o se omite y el resultado de cada ROM, incluidas las que acaban en error). Se filtra con expresiones regulares (por ejemplo `guardados [1-9]` para ver solo las ROMs de las que se descargó algo), «Live» sigue el final o congela la vista, y se puede copiar o guardar.
 - Al cerrar la ventana, si hubo cambios, se vuelve a analizar la colección para ver las categorías y medios nuevos.
 
 Para saber qué ROMs tienen logros, mira [[RetroAchievements]] (menú **RetroAchievements**).
 
+En la pestaña **Elegir y guardar en la colección**, la cabecera de la columna *Scrapear* lleva una casilla de tres estados que marca o desmarca todas las carpetas.
+
 Los formularios de Categorizar y de la descarga masiva muestran las **peticiones de hoy** a ScreenScraper frente al límite diario de tu cuenta, actualizadas con cada petición.
 
-Tras analizar, si hay sistemas con ROMs sin categoría, la aplicación te ofrece **Categorizar** (descarga solo los metadatos de esas ROMs en una ventana con barra de progreso y, si alguna no se encuentra o viene sin categoría, muestra un resumen) o **Categorizar y scrapear** (abre la descarga masiva).
+Tras analizar, si hay sistemas con ROMs sin categoría, la aplicación te ofrece **Categorizar** (descarga solo la categoría de las ROMs sin ella (aunque ya tengan descripción, que no se toca) en una ventana con barra de progreso y, si alguna no se encuentra o viene sin categoría, muestra un resumen) o **Categorizar y scrapear** (abre la descarga masiva).
